@@ -1,0 +1,501 @@
+CustomerID,Gender,Age,Annual_Income,Spending_Score,Purchase_Frequency,City,Occupation,Membership_Type,Previous_Purchase_Amount,Online_Visits,Satisfaction_Score
+CUST0001,Male,42,81349,63,6,Delhi,Analyst,Silver,5960,18,4.5
+CUST0002,Female,60,54939,59,3,Hyderabad,Retired,Silver,3415,13,3.0
+CUST0003,Female,49,81538,44,5,Delhi,Lawyer,Silver,4403,16,3.9
+CUST0004,Female,31,96043,37,12,Ahmedabad,Doctor,Gold,5397,13,1.8
+CUST0005,Male,27,87973,53,8,Hyderabad,Designer,Gold,7555,10,3.4
+CUST0006,Male,43,79203,33,9,Mumbai,Manager,Gold,3307,16,2.0
+CUST0007,Male,22,94866,78,8,Ahmedabad,Business Owner,Gold,10551,16,2.4
+CUST0008,Female,59,97740,51,10,Jaipur,Student,Gold,6722,12,2.6
+CUST0009,Female,52,103700,45,11,Mumbai,Designer,Bronze,8571,14,4.2
+CUST0010,Female,32,83163,47,13,Chennai,Student,Silver,1583,15,3.4
+CUST0011,Male,18,60320,17,9,Delhi,Business Owner,Platinum,1075,5,3.5
+CUST0012,Female,54,69107,26,7,Bangalore,Student,Gold,5012,13,3.3
+CUST0013,Female,36,98782,67,5,Mumbai,Student,Silver,10703,6,4.6
+CUST0014,Male,52,42125,22,8,Chennai,Doctor,Silver,3290,13,3.5
+CUST0015,Male,18,75322,26,9,Jaipur,Designer,Gold,100,14,3.7
+CUST0016,Male,30,53986,44,6,Chennai,Manager,Bronze,1699,10,2.9
+CUST0017,Male,38,65804,57,7,Mumbai,Manager,Gold,6397,14,4.6
+CUST0018,Female,38,100796,61,7,Hyderabad,Engineer,Platinum,11548,12,4.7
+CUST0019,Male,32,70350,56,10,Bangalore,Manager,Platinum,4197,14,3.5
+CUST0020,Male,45,66300,28,10,Ahmedabad,Engineer,Bronze,2202,13,2.9
+CUST0021,Female,25,26924,6,6,Bangalore,Engineer,Bronze,844,9,1.9
+CUST0022,Male,36,85895,68,4,Delhi,Student,Bronze,6582,12,2.6
+CUST0023,Male,39,83073,40,4,Delhi,Business Owner,Silver,5766,12,1.3
+CUST0024,Male,44,125571,53,4,Pune,Student,Bronze,5969,24,2.6
+CUST0025,Male,46,56382,56,9,Delhi,Engineer,Gold,5474,18,3.9
+CUST0026,Female,24,71136,49,7,Pune,Business Owner,Gold,3735,12,3.4
+CUST0027,Male,19,71982,48,11,Delhi,Engineer,Silver,4511,11,5.0
+CUST0028,Female,53,109168,85,8,Delhi,Retired,Bronze,14896,10,3.1
+CUST0029,Female,41,62331,29,12,Bangalore,Student,Platinum,3382,13,3.1
+CUST0030,Male,29,72812,55,10,Jaipur,Manager,Gold,5995,13,4.6
+CUST0031,Female,56,82021,45,4,Jaipur,Teacher,Bronze,6989,11,1.6
+CUST0032,Male,39,70225,45,3,Delhi,Engineer,Silver,2189,4,2.0
+CUST0033,Male,52,52499,58,5,Bangalore,Retired,Silver,4874,6,4.2
+CUST0034,Female,38,70434,48,10,Mumbai,Teacher,Silver,3885,16,3.3
+CUST0035,Female,62,95061,56,5,Chennai,Business Owner,Silver,9362,14,3.3
+CUST0036,Female,59,36257,46,4,Bangalore,Manager,Gold,3532,17,2.6
+CUST0037,Male,35,68723,35,10,Ahmedabad,Engineer,Bronze,4692,10,3.7
+CUST0038,Male,49,45396,21,6,Jaipur,Analyst,Bronze,3898,11,2.7
+CUST0039,Female,45,98461,33,10,Bangalore,Student,Silver,6563,11,3.6
+CUST0040,Male,54,22350,1,11,Chennai,Teacher,Silver,100,14,2.3
+CUST0041,Male,26,49350,65,5,Ahmedabad,Engineer,Bronze,4809,16,3.3
+CUST0042,Female,46,75561,26,8,Kolkata,Engineer,Bronze,3848,14,5.0
+CUST0043,Male,50,108834,49,6,Mumbai,Designer,Silver,8203,9,3.1
+CUST0044,Female,18,63158,34,9,Delhi,Manager,Silver,4278,9,3.4
+CUST0045,Male,23,49454,39,11,Bangalore,Doctor,Platinum,100,12,3.3
+CUST0046,Female,18,117672,67,13,Delhi,Engineer,Bronze,14647,12,3.7
+CUST0047,Male,34,24455,40,4,Delhi,Manager,Silver,1558,10,4.0
+CUST0048,Female,46,15000,15,8,Mumbai,Student,Silver,100,9,3.8
+CUST0049,Female,56,77320,40,5,Hyderabad,Business Owner,Bronze,3268,11,3.8
+CUST0050,Male,38,50942,39,11,Delhi,Business Owner,Gold,100,12,3.3
+CUST0051,Female,57,36405,27,8,Mumbai,Doctor,Platinum,100,12,3.6
+CUST0052,Female,21,84833,69,3,Delhi,Manager,Gold,8566,15,3.3
+CUST0053,Female,18,71826,48,10,Kolkata,Retired,Bronze,7443,12,1.7
+CUST0054,Female,37,49205,45,12,Ahmedabad,Engineer,Silver,3937,9,5.0
+CUST0055,Female,42,29151,38,7,Chennai,Student,Silver,2010,12,4.2
+CUST0056,Female,37,89428,64,8,Bangalore,Business Owner,Platinum,6882,15,2.5
+CUST0057,Male,18,83205,47,2,Surat,Business Owner,Silver,4629,7,3.7
+CUST0058,Male,36,62223,19,6,Delhi,Doctor,Bronze,652,13,2.2
+CUST0059,Male,22,116705,61,2,Delhi,Analyst,Gold,9619,6,3.0
+CUST0060,Male,46,35037,20,11,Delhi,Student,Gold,523,14,2.0
+CUST0061,Male,42,22285,18,11,Mumbai,Student,Silver,187,17,3.4
+CUST0062,Male,26,45626,42,8,Bangalore,Teacher,Bronze,2365,11,1.9
+CUST0063,Female,31,63723,57,14,Ahmedabad,Doctor,Gold,4441,15,3.9
+CUST0064,Male,25,71813,41,13,Hyderabad,Engineer,Gold,4619,14,4.2
+CUST0065,Male,37,58245,42,2,Bangalore,Manager,Silver,3197,10,2.7
+CUST0066,Female,49,74857,67,12,Jaipur,Doctor,Bronze,5129,16,3.7
+CUST0067,Male,26,29956,32,7,Mumbai,Manager,Bronze,1489,12,2.6
+CUST0068,Female,44,105425,90,9,Delhi,Business Owner,Gold,14057,12,4.0
+CUST0069,Male,31,62699,47,6,Chennai,Business Owner,Gold,2050,12,2.8
+CUST0070,Female,28,96284,22,8,Hyderabad,Business Owner,Platinum,2290,12,4.3
+CUST0071,Female,36,74596,53,9,Mumbai,Business Owner,Silver,6825,17,1.7
+CUST0072,Male,25,77789,49,7,Bangalore,Engineer,Platinum,4012,21,2.5
+CUST0073,Male,31,80953,63,8,Hyderabad,Teacher,Platinum,5786,13,2.4
+CUST0074,Female,23,77535,53,6,Pune,Manager,Bronze,5676,20,3.7
+CUST0075,Female,61,82996,42,7,Hyderabad,Manager,Gold,6163,15,4.1
+CUST0076,Female,38,102216,32,10,Delhi,Teacher,Bronze,7621,9,3.8
+CUST0077,Female,29,70502,38,9,Mumbai,Business Owner,Bronze,5007,12,3.0
+CUST0078,Male,40,84852,32,9,Bangalore,Doctor,Bronze,5700,10,1.0
+CUST0079,Male,36,62487,30,2,Mumbai,Doctor,Silver,3331,13,3.5
+CUST0080,Male,35,105323,60,6,Jaipur,Engineer,Silver,8451,12,4.3
+CUST0081,Female,45,46061,58,9,Bangalore,Designer,Gold,4984,11,5.0
+CUST0082,Female,47,115426,60,4,Delhi,Doctor,Bronze,10259,11,3.1
+CUST0083,Male,31,63875,21,13,Pune,Doctor,Bronze,2577,12,2.8
+CUST0084,Male,31,24938,34,8,Chennai,Teacher,Silver,100,12,3.8
+CUST0085,Male,34,68586,58,11,Delhi,Engineer,Silver,6666,12,3.2
+CUST0086,Male,18,45930,24,6,Kolkata,Manager,Silver,1472,13,4.8
+CUST0087,Female,19,88538,44,8,Ahmedabad,Engineer,Bronze,6190,11,2.7
+CUST0088,Female,54,46726,34,7,Hyderabad,Engineer,Platinum,2255,13,3.3
+CUST0089,Female,57,52506,23,11,Mumbai,Manager,Gold,1395,11,4.4
+CUST0090,Male,35,15000,34,8,Chennai,Teacher,Silver,1492,8,3.8
+CUST0091,Male,44,52335,33,11,Pune,Manager,Gold,1981,10,4.7
+CUST0092,Female,41,15000,30,2,Mumbai,Student,Bronze,100,16,3.1
+CUST0093,Female,74,20650,12,5,Delhi,Doctor,Bronze,100,6,4.8
+CUST0094,Female,51,86291,39,5,Ahmedabad,Manager,Platinum,5324,8,1.8
+CUST0095,Female,36,87002,56,6,Mumbai,Engineer,Silver,6637,15,1.9
+CUST0096,Female,26,76912,37,12,Pune,Student,Platinum,1674,11,4.8
+CUST0097,Female,18,37924,57,5,Bangalore,Business Owner,Gold,3402,14,3.5
+CUST0098,Male,40,63664,33,7,Bangalore,Teacher,Bronze,3010,14,4.4
+CUST0099,Male,28,64899,42,7,Mumbai,Manager,Gold,3339,11,3.6
+CUST0100,Male,20,32565,43,13,Kolkata,Designer,Platinum,2470,6,3.5
+CUST0101,Male,30,107095,30,9,Bangalore,Retired,Bronze,6791,14,2.2
+CUST0102,Female,25,89566,20,8,Chennai,Manager,Bronze,4613,19,3.5
+CUST0103,Male,58,58813,14,8,Hyderabad,Business Owner,Bronze,1450,11,4.9
+CUST0104,Female,48,65752,58,4,Pune,Doctor,Gold,5593,10,3.6
+CUST0105,Female,37,70834,32,10,Jaipur,Doctor,Gold,3636,7,4.2
+CUST0106,Male,55,15000,62,13,Chennai,Business Owner,Platinum,1858,13,4.2
+CUST0107,Male,38,58079,28,6,Bangalore,Business Owner,Silver,2036,18,2.5
+CUST0108,Female,27,45904,36,9,Jaipur,Lawyer,Gold,2740,17,4.4
+CUST0109,Male,56,36954,54,9,Hyderabad,Business Owner,Silver,632,15,3.2
+CUST0110,Male,44,57129,67,9,Delhi,Business Owner,Bronze,5863,11,3.2
+CUST0111,Male,25,115335,85,3,Mumbai,Business Owner,Gold,15420,11,5.0
+CUST0112,Male,35,82943,63,8,Kolkata,Analyst,Silver,7103,7,4.1
+CUST0113,Female,27,49006,50,9,Bangalore,Manager,Gold,3532,14,2.9
+CUST0114,Female,21,81032,53,7,Hyderabad,Manager,Silver,4774,14,3.6
+CUST0115,Female,49,104181,62,6,Bangalore,Teacher,Platinum,7813,14,3.5
+CUST0116,Female,60,90889,38,4,Delhi,Analyst,Platinum,5496,18,5.0
+CUST0117,Female,21,66669,27,16,Hyderabad,Engineer,Bronze,1605,11,3.5
+CUST0118,Male,44,46885,34,11,Mumbai,Designer,Gold,100,10,5.0
+CUST0119,Female,30,84550,42,9,Bangalore,Student,Platinum,3658,13,2.2
+CUST0120,Female,32,76017,36,7,Chennai,Business Owner,Bronze,2655,10,3.5
+CUST0121,Female,30,90065,57,13,Bangalore,Student,Gold,8862,10,2.7
+CUST0122,Female,27,82784,59,4,Pune,Manager,Platinum,7595,8,3.0
+CUST0123,Male,38,94387,49,10,Kolkata,Engineer,Bronze,5630,7,3.0
+CUST0124,Male,28,50013,57,8,Kolkata,Designer,Bronze,3394,12,2.8
+CUST0125,Male,41,101887,33,8,Mumbai,Business Owner,Bronze,7011,13,5.0
+CUST0126,Male,37,70532,38,5,Delhi,Teacher,Silver,5424,4,4.9
+CUST0127,Female,35,123107,46,9,Chennai,Engineer,Silver,6817,10,3.9
+CUST0128,Female,27,45702,5,5,Jaipur,Business Owner,Bronze,2088,10,3.0
+CUST0129,Male,31,113606,52,6,Kolkata,Student,Silver,8740,12,2.8
+CUST0130,Female,47,70541,39,8,Kolkata,Business Owner,Silver,5326,11,4.2
+CUST0131,Male,44,46760,56,5,Delhi,Manager,Bronze,3682,10,3.8
+CUST0132,Male,26,51451,44,13,Bangalore,Business Owner,Bronze,5174,12,3.4
+CUST0133,Male,39,56030,21,11,Bangalore,Retired,Silver,100,6,4.0
+CUST0134,Male,47,76876,70,9,Mumbai,Student,Bronze,7688,19,4.4
+CUST0135,Female,18,79639,62,6,Mumbai,Analyst,Bronze,9231,14,3.3
+CUST0136,Male,44,48936,43,9,Jaipur,Engineer,Bronze,100,16,2.7
+CUST0137,Female,30,64318,35,9,Delhi,Business Owner,Silver,3307,9,2.2
+CUST0138,Female,44,124983,43,3,Delhi,Teacher,Silver,7471,12,3.8
+CUST0139,Male,28,113371,48,7,Mumbai,Student,Silver,9189,7,5.0
+CUST0140,Female,18,77217,59,8,Jaipur,Designer,Gold,8438,12,2.4
+CUST0141,Female,18,66064,68,8,Chennai,Engineer,Silver,7833,12,4.6
+CUST0142,Male,38,68360,63,7,Hyderabad,Engineer,Silver,6821,7,2.8
+CUST0143,Female,41,82178,37,6,Ahmedabad,Designer,Silver,4621,14,3.0
+CUST0144,Male,27,36361,14,5,Bangalore,Doctor,Platinum,249,10,4.4
+CUST0145,Male,45,57793,39,10,Hyderabad,Manager,Gold,3695,10,3.2
+CUST0146,Male,18,18279,1,5,Mumbai,Student,Bronze,2216,11,3.7
+CUST0147,Female,37,76178,47,8,Delhi,Analyst,Bronze,4124,7,3.7
+CUST0148,Female,23,83121,42,8,Kolkata,Engineer,Gold,4633,11,2.8
+CUST0149,Male,30,51470,28,8,Pune,Engineer,Platinum,2048,14,4.4
+CUST0150,Male,38,109071,28,6,Bangalore,Student,Bronze,6082,17,3.4
+CUST0151,Female,27,30678,36,8,Bangalore,Lawyer,Silver,1991,11,2.1
+CUST0152,Male,33,23997,19,7,Chennai,Business Owner,Bronze,2159,19,2.6
+CUST0153,Male,50,71284,23,10,Mumbai,Teacher,Silver,4010,9,1.0
+CUST0154,Female,31,94318,5,7,Delhi,Manager,Bronze,1595,15,3.6
+CUST0155,Female,48,112149,53,8,Delhi,Lawyer,Gold,7319,14,4.8
+CUST0156,Male,24,52151,62,9,Delhi,Analyst,Bronze,7341,9,2.5
+CUST0157,Female,44,95203,73,8,Kolkata,Retired,Silver,12543,12,4.1
+CUST0158,Female,55,63921,32,6,Delhi,Engineer,Bronze,3163,12,3.9
+CUST0159,Male,18,60166,29,9,Delhi,Engineer,Silver,544,15,2.7
+CUST0160,Female,28,89742,53,7,Chennai,Manager,Bronze,4793,16,5.0
+CUST0161,Male,44,83265,30,8,Ahmedabad,Analyst,Bronze,4128,16,3.2
+CUST0162,Female,35,20861,30,11,Delhi,Teacher,Silver,100,10,5.0
+CUST0163,Female,42,106343,63,7,Mumbai,Doctor,Bronze,7473,8,1.9
+CUST0164,Female,30,103642,69,9,Bangalore,Analyst,Silver,8357,14,3.2
+CUST0165,Male,39,47484,32,8,Pune,Engineer,Platinum,1574,16,3.3
+CUST0166,Female,36,76082,39,6,Chennai,Business Owner,Silver,4743,8,3.5
+CUST0167,Male,52,78832,30,6,Kolkata,Student,Bronze,5656,12,4.2
+CUST0168,Male,41,72298,29,14,Jaipur,Student,Bronze,3871,15,5.0
+CUST0169,Male,42,49591,31,12,Kolkata,Manager,Silver,1733,13,4.0
+CUST0170,Female,33,46194,39,5,Hyderabad,Teacher,Silver,3272,8,3.5
+CUST0171,Female,32,64284,52,12,Chennai,Manager,Silver,5450,17,2.4
+CUST0172,Male,32,97836,37,8,Mumbai,Student,Bronze,6539,9,1.6
+CUST0173,Female,42,80220,66,7,Surat,Student,Silver,7881,11,4.7
+CUST0174,Male,32,54622,32,4,Bangalore,Manager,Bronze,4176,10,3.0
+CUST0175,Female,41,86607,45,5,Mumbai,Doctor,Bronze,7082,10,5.0
+CUST0176,Male,62,15000,13,5,Hyderabad,Engineer,Silver,416,11,4.4
+CUST0177,Female,48,97165,12,4,Delhi,Engineer,Bronze,1570,9,3.8
+CUST0178,Male,34,16288,38,7,Hyderabad,Doctor,Silver,2308,14,3.9
+CUST0179,Female,52,54851,47,9,Hyderabad,Student,Gold,2796,12,3.9
+CUST0180,Male,33,33649,25,7,Bangalore,Designer,Bronze,100,10,2.8
+CUST0181,Male,18,28748,29,6,Kolkata,Manager,Gold,100,10,1.7
+CUST0182,Male,25,97503,56,7,Delhi,Analyst,Silver,6995,11,2.9
+CUST0183,Female,18,51904,12,4,Bangalore,Teacher,Platinum,1923,12,3.5
+CUST0184,Female,33,74702,34,9,Chennai,Business Owner,Silver,3175,12,2.9
+CUST0185,Male,38,63686,51,10,Hyderabad,Business Owner,Platinum,5178,14,2.2
+CUST0186,Female,58,78357,24,11,Kolkata,Doctor,Platinum,2077,7,2.8
+CUST0187,Female,41,67151,44,11,Bangalore,Engineer,Silver,3700,6,4.5
+CUST0188,Female,35,29076,8,8,Hyderabad,Student,Gold,100,9,4.2
+CUST0189,Female,47,92895,54,10,Mumbai,Retired,Bronze,7386,12,3.7
+CUST0190,Male,18,51174,34,9,Jaipur,Engineer,Silver,2347,11,4.1
+CUST0191,Male,40,21415,2,8,Bangalore,Engineer,Gold,683,15,2.4
+CUST0192,Female,47,53012,53,3,Pune,Analyst,Bronze,4646,16,2.7
+CUST0193,Female,20,107021,41,5,Mumbai,Doctor,Gold,6286,8,3.8
+CUST0194,Female,51,88806,34,7,Delhi,Analyst,Platinum,2269,10,2.5
+CUST0195,Male,42,55237,39,7,Chennai,Manager,Gold,4837,10,3.6
+CUST0196,Male,33,55220,53,8,Ahmedabad,Lawyer,Gold,4262,9,2.2
+CUST0197,Female,45,55994,21,5,Chennai,Business Owner,Gold,1883,14,1.9
+CUST0198,Female,65,123148,57,7,Jaipur,Manager,Platinum,12929,7,4.2
+CUST0199,Female,40,75694,49,7,Chennai,Business Owner,Bronze,6925,11,4.5
+CUST0200,Female,40,77041,53,7,Chennai,Manager,Bronze,6794,14,2.9
+CUST0201,Female,32,93847,50,7,Mumbai,Business Owner,Silver,7035,10,2.0
+CUST0202,Male,27,71686,36,10,Kolkata,Doctor,Silver,3853,13,1.3
+CUST0203,Male,47,57746,24,7,Delhi,Student,Silver,2439,9,5.0
+CUST0204,Female,27,59502,39,9,Ahmedabad,Student,Silver,4091,10,3.6
+CUST0205,Female,38,62995,22,7,Ahmedabad,Analyst,Bronze,4645,12,2.9
+CUST0206,Male,32,63957,1,5,Jaipur,Manager,Bronze,3805,18,3.1
+CUST0207,Male,43,85373,52,8,Chennai,Manager,Silver,7094,10,1.6
+CUST0208,Female,42,66454,53,12,Hyderabad,Engineer,Platinum,2053,9,4.1
+CUST0209,Male,50,85513,10,4,Kolkata,Manager,Gold,100,17,5.0
+CUST0210,Male,31,62739,23,9,Mumbai,Student,Platinum,4881,7,2.7
+CUST0211,Female,34,67201,49,7,Hyderabad,Designer,Gold,6017,10,5.0
+CUST0212,Female,26,15000,55,9,Mumbai,Lawyer,Silver,1876,13,3.4
+CUST0213,Female,32,90657,47,10,Chennai,Engineer,Silver,6141,8,5.0
+CUST0214,Male,42,74701,31,6,Mumbai,Analyst,Silver,1690,10,3.8
+CUST0215,Female,47,92944,45,11,Delhi,Engineer,Bronze,8790,4,3.8
+CUST0216,Male,26,15000,45,6,Bangalore,Business Owner,Silver,100,8,5.0
+CUST0217,Male,48,123474,47,9,Bangalore,Student,Silver,9798,12,4.3
+CUST0218,Female,54,61091,26,9,Hyderabad,Engineer,Bronze,431,9,3.9
+CUST0219,Female,42,96029,41,7,Mumbai,Analyst,Bronze,5582,15,1.6
+CUST0220,Female,60,35882,16,7,Chennai,Engineer,Bronze,2350,18,2.0
+CUST0221,Female,28,82157,46,8,Delhi,Engineer,Silver,5294,12,4.0
+CUST0222,Female,23,35504,55,12,Chennai,Student,Bronze,2376,13,5.0
+CUST0223,Male,18,47534,39,7,Hyderabad,Manager,Bronze,2796,8,3.6
+CUST0224,Male,55,118592,51,4,Chennai,Lawyer,Silver,7068,12,2.9
+CUST0225,Male,45,59660,33,7,Pune,Manager,Silver,666,14,1.7
+CUST0226,Male,37,71088,17,7,Delhi,Manager,Silver,2884,8,2.7
+CUST0227,Female,41,89361,60,7,Pune,Business Owner,Gold,7409,14,3.6
+CUST0228,Male,24,78879,42,5,Bangalore,Engineer,Silver,6029,11,2.6
+CUST0229,Female,67,69211,38,7,Chennai,Engineer,Gold,5622,14,2.5
+CUST0230,Female,39,75218,90,6,Hyderabad,Student,Bronze,11952,12,3.4
+CUST0231,Female,39,132295,64,7,Mumbai,Manager,Bronze,10268,19,4.9
+CUST0232,Female,46,63386,27,7,Hyderabad,Business Owner,Platinum,1520,18,4.2
+CUST0233,Female,43,70630,34,11,Hyderabad,Manager,Bronze,4408,16,3.8
+CUST0234,Female,40,94418,65,10,Delhi,Student,Gold,10035,11,3.7
+CUST0235,Male,28,95954,50,8,Mumbai,Engineer,Platinum,10570,15,4.1
+CUST0236,Female,43,98236,27,11,Mumbai,Doctor,Platinum,2617,13,3.4
+CUST0237,Male,60,82884,58,7,Jaipur,Analyst,Silver,8963,10,3.1
+CUST0238,Male,54,32995,19,11,Pune,Manager,Bronze,1498,12,4.2
+CUST0239,Female,57,110736,81,4,Mumbai,Designer,Platinum,10994,7,3.3
+CUST0240,Male,31,32902,46,6,Bangalore,Engineer,Bronze,1448,20,2.3
+CUST0241,Female,26,73473,35,8,Hyderabad,Retired,Platinum,4251,19,4.9
+CUST0242,Female,36,43880,52,12,Kolkata,Doctor,Gold,866,13,1.6
+CUST0243,Female,38,63204,39,6,Mumbai,Engineer,Gold,586,16,5.0
+CUST0244,Male,51,74205,55,6,Delhi,Retired,Silver,3480,12,4.0
+CUST0245,Male,18,73998,49,8,Ahmedabad,Teacher,Bronze,5827,13,2.5
+CUST0246,Female,56,76813,30,10,Mumbai,Manager,Bronze,2729,6,3.5
+CUST0247,Male,36,110183,43,9,Delhi,Engineer,Platinum,6176,12,3.1
+CUST0248,Female,32,77698,58,13,Jaipur,Student,Silver,5881,10,4.3
+CUST0249,Female,25,58163,32,8,Hyderabad,Designer,Gold,655,17,4.3
+CUST0250,Female,18,91994,41,11,Delhi,Teacher,Bronze,4973,16,4.0
+CUST0251,Male,47,98305,35,10,Mumbai,Manager,Bronze,2430,7,4.2
+CUST0252,Male,38,30626,35,11,Mumbai,Doctor,Gold,3389,10,3.4
+CUST0253,Female,22,81727,75,13,Delhi,Manager,Silver,11732,15,5.0
+CUST0254,Male,22,84632,29,6,Ahmedabad,Teacher,Bronze,192,9,4.7
+CUST0255,Male,33,56668,37,12,Bangalore,Doctor,Bronze,2441,12,3.0
+CUST0256,Female,58,103519,72,7,Pune,Teacher,Silver,10574,15,4.3
+CUST0257,Female,34,60798,37,9,Ahmedabad,Engineer,Silver,3112,11,4.2
+CUST0258,Female,19,68516,47,5,Bangalore,Designer,Platinum,6332,15,3.2
+CUST0259,Female,35,60153,22,8,Delhi,Business Owner,Bronze,1285,11,3.2
+CUST0260,Male,34,65436,46,10,Chennai,Doctor,Silver,4382,11,4.7
+CUST0261,Female,18,34304,27,9,Ahmedabad,Business Owner,Silver,5857,10,3.5
+CUST0262,Female,37,24678,42,2,Kolkata,Teacher,Bronze,1387,11,3.8
+CUST0263,Male,35,109646,70,8,Mumbai,Analyst,Silver,14162,15,4.9
+CUST0264,Female,46,41285,71,7,Pune,Retired,Gold,5149,12,5.0
+CUST0265,Female,60,37241,39,4,Chennai,Business Owner,Bronze,1348,16,3.0
+CUST0266,Female,51,15000,29,8,Ahmedabad,Designer,Silver,100,8,3.3
+CUST0267,Female,34,47109,37,13,Mumbai,Student,Bronze,2603,6,3.6
+CUST0268,Female,24,27953,23,5,Chennai,Engineer,Gold,100,15,3.6
+CUST0269,Male,68,110976,58,4,Ahmedabad,Manager,Bronze,8359,10,3.9
+CUST0270,Male,38,93274,43,9,Bangalore,Student,Silver,5381,17,3.0
+CUST0271,Female,38,45731,36,4,Chennai,Manager,Gold,2909,11,2.2
+CUST0272,Female,37,128068,78,6,Mumbai,Designer,Gold,17722,14,5.0
+CUST0273,Female,40,92489,32,8,Delhi,Business Owner,Platinum,3712,14,4.1
+CUST0274,Female,36,55904,53,11,Delhi,Designer,Platinum,5136,12,3.1
+CUST0275,Female,31,15000,44,8,Jaipur,Analyst,Silver,100,7,3.9
+CUST0276,Female,31,129146,56,4,Delhi,Student,Bronze,12438,14,5.0
+CUST0277,Female,37,26091,1,6,Bangalore,Manager,Bronze,100,12,2.7
+CUST0278,Female,31,18928,16,9,Hyderabad,Teacher,Platinum,1651,8,3.7
+CUST0279,Female,29,93631,67,9,Mumbai,Retired,Silver,9288,8,2.1
+CUST0280,Female,39,133313,59,6,Chennai,Manager,Bronze,11617,9,3.4
+CUST0281,Female,34,103759,36,10,Pune,Engineer,Gold,5152,8,4.1
+CUST0282,Male,56,80789,36,6,Ahmedabad,Teacher,Silver,2410,16,2.4
+CUST0283,Male,18,81653,57,4,Hyderabad,Manager,Platinum,5108,9,3.3
+CUST0284,Male,51,88895,54,4,Hyderabad,Engineer,Bronze,8455,15,4.3
+CUST0285,Female,52,86250,42,8,Mumbai,Engineer,Silver,5451,9,4.1
+CUST0286,Male,18,72873,36,9,Jaipur,Business Owner,Gold,3473,15,2.3
+CUST0287,Male,33,67917,34,10,Mumbai,Teacher,Bronze,4128,14,3.9
+CUST0288,Female,33,63247,25,13,Kolkata,Business Owner,Bronze,2523,8,4.1
+CUST0289,Male,21,43888,57,11,Delhi,Teacher,Silver,2563,10,3.6
+CUST0290,Female,28,57141,32,8,Jaipur,Engineer,Platinum,6434,16,4.6
+CUST0291,Male,24,17597,43,11,Pune,Manager,Gold,2246,11,2.9
+CUST0292,Male,59,62246,61,1,Pune,Student,Silver,5886,10,3.9
+CUST0293,Female,49,37319,46,14,Delhi,Doctor,Platinum,1804,11,2.3
+CUST0294,Male,53,34099,23,10,Bangalore,Teacher,Silver,2605,16,1.9
+CUST0295,Male,46,70037,47,9,Hyderabad,Student,Silver,3756,12,4.3
+CUST0296,Female,24,103976,50,10,Pune,Engineer,Bronze,6490,15,3.5
+CUST0297,Female,31,90712,33,6,Mumbai,Engineer,Bronze,7030,9,3.0
+CUST0298,Male,43,21025,31,12,Jaipur,Engineer,Gold,1023,15,2.4
+CUST0299,Female,23,37290,13,6,Ahmedabad,Analyst,Platinum,100,8,4.3
+CUST0300,Male,46,91341,65,11,Delhi,Analyst,Bronze,8914,11,2.0
+CUST0301,Male,35,37490,24,7,Kolkata,Analyst,Gold,2624,13,4.5
+CUST0302,Female,33,58710,40,7,Chennai,Manager,Bronze,4454,16,4.0
+CUST0303,Female,46,80401,48,7,Bangalore,Manager,Silver,7250,9,2.0
+CUST0304,Female,43,37886,27,3,Delhi,Business Owner,Silver,100,12,3.6
+CUST0305,Female,33,67950,49,5,Hyderabad,Manager,Bronze,6418,9,5.0
+CUST0306,Female,51,27647,21,7,Pune,Engineer,Platinum,602,14,4.7
+CUST0307,Female,25,48161,47,14,Bangalore,Manager,Gold,3529,12,2.7
+CUST0308,Male,45,73953,21,9,Hyderabad,Analyst,Silver,4143,15,4.2
+CUST0309,Female,45,20396,28,4,Pune,Student,Silver,1910,9,2.1
+CUST0310,Male,34,77333,72,12,Pune,Teacher,Silver,8878,7,2.1
+CUST0311,Male,41,64450,24,9,Mumbai,Teacher,Silver,100,15,3.4
+CUST0312,Male,22,80469,33,5,Ahmedabad,Manager,Gold,3914,15,4.1
+CUST0313,Male,49,71269,49,5,Bangalore,Manager,Bronze,4061,13,4.3
+CUST0314,Female,35,103195,53,7,Delhi,Designer,Silver,9270,13,4.3
+CUST0315,Female,31,68506,45,13,Delhi,Teacher,Gold,6110,14,4.0
+CUST0316,Female,50,52976,43,10,Chennai,Analyst,Bronze,2963,14,1.9
+CUST0317,Male,29,68424,50,10,Ahmedabad,Student,Bronze,4131,10,3.4
+CUST0318,Male,21,80212,60,5,Bangalore,Designer,Silver,9553,18,4.5
+CUST0319,Male,19,66368,46,7,Pune,Student,Silver,3674,7,3.9
+CUST0320,Male,45,66136,36,5,Mumbai,Student,Bronze,1779,15,3.7
+CUST0321,Female,22,45344,43,11,Bangalore,Student,Silver,1675,9,3.8
+CUST0322,Female,59,46438,62,7,Surat,Analyst,Silver,3486,19,3.8
+CUST0323,Female,18,25727,25,9,Kolkata,Retired,Bronze,100,9,1.5
+CUST0324,Male,58,113988,39,7,Delhi,Engineer,Gold,7936,8,4.7
+CUST0325,Female,40,30171,45,8,Chennai,Engineer,Gold,100,10,3.4
+CUST0326,Female,36,45598,31,6,Delhi,Lawyer,Gold,796,11,4.2
+CUST0327,Female,31,44884,1,2,Bangalore,Student,Gold,100,12,1.2
+CUST0328,Female,42,90057,59,6,Kolkata,Manager,Gold,8285,13,5.0
+CUST0329,Male,37,56741,28,6,Kolkata,Student,Platinum,4920,11,2.3
+CUST0330,Male,51,99936,48,12,Delhi,Engineer,Silver,9513,19,5.0
+CUST0331,Male,39,46142,38,5,Jaipur,Analyst,Gold,228,15,5.0
+CUST0332,Female,39,72811,44,5,Hyderabad,Analyst,Silver,1943,9,2.2
+CUST0333,Male,33,41610,43,6,Bangalore,Teacher,Platinum,2721,12,4.3
+CUST0334,Male,37,125064,50,6,Chennai,Teacher,Bronze,8370,9,2.5
+CUST0335,Male,41,31747,37,9,Hyderabad,Analyst,Silver,100,13,2.9
+CUST0336,Male,18,73674,38,12,Chennai,Engineer,Platinum,4223,18,2.9
+CUST0337,Female,21,82745,55,10,Chennai,Designer,Silver,7172,8,3.9
+CUST0338,Female,46,76586,52,5,Chennai,Doctor,Silver,4715,14,3.8
+CUST0339,Male,40,59811,23,10,Mumbai,Student,Silver,1127,15,2.3
+CUST0340,Male,35,61365,54,12,Kolkata,Lawyer,Silver,3827,12,3.9
+CUST0341,Female,38,66226,31,4,Chennai,Manager,Silver,2462,16,3.3
+CUST0342,Male,42,60883,50,8,Mumbai,Business Owner,Bronze,5378,14,1.7
+CUST0343,Male,31,91988,53,8,Pune,Manager,Silver,5696,12,3.1
+CUST0344,Male,28,126894,85,7,Jaipur,Teacher,Bronze,15217,10,5.0
+CUST0345,Male,40,49390,31,6,Jaipur,Teacher,Gold,1697,15,3.1
+CUST0346,Female,26,26645,22,6,Bangalore,Retired,Gold,869,8,1.7
+CUST0347,Female,42,62528,38,8,Mumbai,Analyst,Silver,3978,15,4.3
+CUST0348,Male,18,137231,56,9,Chennai,Manager,Platinum,14590,12,2.6
+CUST0349,Male,50,42497,44,11,Mumbai,Teacher,Silver,3662,14,3.7
+CUST0350,Female,43,110895,29,11,Jaipur,Engineer,Bronze,5717,17,3.3
+CUST0351,Female,41,111975,37,6,Delhi,Engineer,Silver,5814,9,5.0
+CUST0352,Female,49,49499,18,8,Delhi,Student,Gold,100,14,3.3
+CUST0353,Female,57,80931,58,10,Bangalore,Analyst,Gold,6248,11,2.4
+CUST0354,Male,50,110595,78,6,Bangalore,Student,Silver,11874,11,3.0
+CUST0355,Male,18,54384,34,7,Kolkata,Designer,Gold,3361,12,2.3
+CUST0356,Female,22,59299,35,6,Bangalore,Engineer,Gold,636,23,3.3
+CUST0357,Male,30,48712,35,8,Mumbai,Business Owner,Bronze,3446,13,5.0
+CUST0358,Female,38,36586,48,8,Delhi,Doctor,Gold,2458,12,4.7
+CUST0359,Female,44,46820,20,13,Chennai,Business Owner,Bronze,2504,13,5.0
+CUST0360,Female,29,30729,32,5,Mumbai,Engineer,Silver,389,8,4.0
+CUST0361,Male,40,65954,54,9,Hyderabad,Lawyer,Bronze,3990,15,3.6
+CUST0362,Female,28,43440,40,8,Chennai,Doctor,Bronze,1996,8,2.5
+CUST0363,Male,30,71546,44,11,Pune,Lawyer,Silver,4076,12,3.8
+CUST0364,Female,21,21434,41,7,Jaipur,Business Owner,Silver,2527,9,3.4
+CUST0365,Female,26,74264,1,8,Ahmedabad,Retired,Bronze,1306,6,4.3
+CUST0366,Male,21,88338,56,4,Jaipur,Student,Platinum,10277,11,2.4
+CUST0367,Female,26,15000,14,7,Delhi,Lawyer,Gold,100,13,3.6
+CUST0368,Female,50,75473,15,8,Mumbai,Engineer,Gold,100,13,1.9
+CUST0369,Male,26,99374,57,12,Delhi,Analyst,Platinum,7882,19,3.8
+CUST0370,Male,69,31130,49,8,Ahmedabad,Designer,Silver,2634,15,4.2
+CUST0371,Male,43,111832,51,7,Surat,Engineer,Bronze,9626,10,1.9
+CUST0372,Male,40,76732,57,9,Ahmedabad,Engineer,Silver,7015,14,2.2
+CUST0373,Male,27,45259,57,9,Mumbai,Business Owner,Gold,3125,7,2.2
+CUST0374,Female,46,63438,58,10,Jaipur,Lawyer,Bronze,8090,3,3.3
+CUST0375,Male,31,80633,68,4,Bangalore,Student,Bronze,6673,11,2.1
+CUST0376,Male,39,67128,51,5,Mumbai,Student,Silver,4723,11,4.9
+CUST0377,Female,68,80085,45,10,Bangalore,Engineer,Silver,3785,18,3.9
+CUST0378,Male,36,39221,7,13,Mumbai,Engineer,Bronze,441,13,4.1
+CUST0379,Female,51,69742,37,13,Chennai,Analyst,Bronze,6254,19,1.9
+CUST0380,Male,29,25415,14,7,Delhi,Engineer,Gold,322,9,4.8
+CUST0381,Male,37,61885,71,8,Bangalore,Manager,Bronze,6388,11,4.1
+CUST0382,Female,59,39690,29,6,Hyderabad,Lawyer,Bronze,100,13,2.8
+CUST0383,Female,30,44405,35,10,Ahmedabad,Doctor,Bronze,1900,6,2.0
+CUST0384,Female,59,99610,58,8,Hyderabad,Manager,Bronze,10391,7,3.4
+CUST0385,Female,46,95556,49,5,Bangalore,Engineer,Gold,6648,7,3.0
+CUST0386,Female,31,82055,70,10,Kolkata,Manager,Bronze,8139,5,3.1
+CUST0387,Male,45,34415,20,13,Ahmedabad,Engineer,Bronze,2691,14,2.8
+CUST0388,Male,49,56140,39,3,Mumbai,Manager,Gold,2813,9,4.2
+CUST0389,Female,45,98966,38,10,Chennai,Teacher,Silver,7579,9,1.0
+CUST0390,Female,19,68968,20,1,Delhi,Business Owner,Silver,142,11,4.9
+CUST0391,Female,29,129941,49,5,Mumbai,Student,Bronze,10567,14,4.5
+CUST0392,Male,35,76012,42,10,Hyderabad,Engineer,Silver,7258,9,3.7
+CUST0393,Male,37,70377,34,13,Ahmedabad,Analyst,Bronze,5101,10,3.4
+CUST0394,Female,45,56344,26,11,Mumbai,Teacher,Platinum,100,15,4.6
+CUST0395,Male,40,68739,19,6,Kolkata,Manager,Bronze,1001,9,3.5
+CUST0396,Female,21,60730,36,9,Ahmedabad,Engineer,Platinum,2916,13,3.2
+CUST0397,Female,42,84827,22,11,Ahmedabad,Manager,Platinum,4314,12,4.6
+CUST0398,Male,45,91787,58,8,Delhi,Engineer,Gold,5988,13,5.0
+CUST0399,Female,44,42992,34,6,Ahmedabad,Business Owner,Bronze,664,7,2.5
+CUST0400,Female,50,27725,6,4,Delhi,Doctor,Silver,100,7,3.9
+CUST0401,Male,48,15000,19,10,Chennai,Analyst,Platinum,100,5,2.4
+CUST0402,Female,43,79223,32,13,Mumbai,Teacher,Silver,1925,8,4.0
+CUST0403,Female,37,34105,35,6,Mumbai,Designer,Platinum,4187,13,2.7
+CUST0404,Female,18,15000,44,6,Pune,Designer,Bronze,100,13,4.7
+CUST0405,Male,43,75880,14,8,Bangalore,Doctor,Bronze,2629,13,3.4
+CUST0406,Female,40,134803,62,8,Delhi,Manager,Gold,12563,10,3.5
+CUST0407,Male,41,64830,37,10,Delhi,Engineer,Gold,3604,16,5.0
+CUST0408,Male,22,88477,56,7,Hyderabad,Business Owner,Bronze,6544,10,2.8
+CUST0409,Female,25,67291,43,8,Mumbai,Manager,Gold,5495,16,4.2
+CUST0410,Male,50,62231,27,8,Kolkata,Manager,Bronze,2751,19,2.9
+CUST0411,Male,37,90734,42,13,Mumbai,Manager,Gold,5861,9,4.7
+CUST0412,Female,46,56872,25,8,Delhi,Teacher,Bronze,1242,10,5.0
+CUST0413,Female,38,72486,57,6,Bangalore,Business Owner,Silver,5552,13,3.2
+CUST0414,Female,38,74007,42,9,Chennai,Engineer,Bronze,5545,16,1.3
+CUST0415,Female,49,46293,62,6,Bangalore,Manager,Bronze,4650,13,2.8
+CUST0416,Male,31,92777,46,7,Delhi,Student,Silver,6586,10,5.0
+CUST0417,Male,39,60101,27,6,Jaipur,Manager,Gold,1303,9,2.9
+CUST0418,Male,32,43839,10,12,Hyderabad,Doctor,Gold,3573,9,5.0
+CUST0419,Female,32,80022,16,4,Mumbai,Teacher,Bronze,1200,17,2.9
+CUST0420,Female,34,39842,8,7,Bangalore,Teacher,Bronze,432,14,2.9
+CUST0421,Female,40,65789,43,6,Ahmedabad,Engineer,Bronze,3962,17,4.3
+CUST0422,Female,32,64744,47,10,Delhi,Teacher,Bronze,7496,10,4.2
+CUST0423,Male,53,95405,24,3,Mumbai,Analyst,Silver,2998,10,4.4
+CUST0424,Female,27,78291,56,7,Pune,Designer,Silver,6002,7,3.5
+CUST0425,Male,35,64299,32,6,Hyderabad,Student,Gold,3263,8,4.5
+CUST0426,Female,32,87897,48,7,Chennai,Business Owner,Silver,5288,13,4.5
+CUST0427,Male,55,103925,75,5,Mumbai,Engineer,Platinum,11858,13,4.6
+CUST0428,Female,40,80618,57,10,Mumbai,Designer,Platinum,10450,12,2.9
+CUST0429,Male,50,65289,35,8,Hyderabad,Engineer,Silver,3877,11,4.5
+CUST0430,Male,20,28268,15,6,Delhi,Lawyer,Bronze,1030,12,3.0
+CUST0431,Male,41,35176,1,7,Chennai,Student,Bronze,100,15,3.3
+CUST0432,Female,48,56453,26,6,Chennai,Teacher,Silver,4765,10,3.3
+CUST0433,Female,38,47933,31,14,Delhi,Lawyer,Gold,5137,9,2.5
+CUST0434,Male,50,59764,23,9,Jaipur,Engineer,Gold,3340,14,1.8
+CUST0435,Male,31,66586,38,7,Kolkata,Student,Bronze,4776,15,4.7
+CUST0436,Female,54,79831,45,8,Pune,Student,Platinum,5036,15,2.8
+CUST0437,Male,65,63026,35,8,Mumbai,Doctor,Bronze,3895,9,3.2
+CUST0438,Female,33,78622,33,12,Mumbai,Business Owner,Gold,2639,11,2.8
+CUST0439,Female,32,66805,42,10,Chennai,Manager,Gold,2519,13,3.2
+CUST0440,Male,55,15000,31,11,Mumbai,Manager,Bronze,100,12,3.0
+CUST0441,Male,56,38698,15,9,Surat,Engineer,Bronze,1486,13,4.8
+CUST0442,Female,31,60965,59,5,Mumbai,Lawyer,Bronze,3327,11,2.9
+CUST0443,Male,32,31128,27,6,Chennai,Engineer,Bronze,511,9,5.0
+CUST0444,Male,34,81798,44,8,Bangalore,Doctor,Gold,5306,8,4.6
+CUST0445,Female,21,107861,62,6,Hyderabad,Teacher,Bronze,11524,11,3.0
+CUST0446,Female,26,99125,53,10,Mumbai,Engineer,Bronze,7013,14,3.8
+CUST0447,Female,25,59023,52,10,Bangalore,Engineer,Silver,6273,10,4.0
+CUST0448,Female,28,106740,56,7,Delhi,Retired,Bronze,10374,9,4.3
+CUST0449,Male,37,69162,31,8,Ahmedabad,Teacher,Silver,1609,12,4.4
+CUST0450,Male,40,55561,42,12,Mumbai,Engineer,Gold,5184,8,3.7
+CUST0451,Female,56,47824,17,8,Ahmedabad,Engineer,Silver,794,12,2.5
+CUST0452,Female,26,56530,38,8,Kolkata,Manager,Gold,2473,8,4.1
+CUST0453,Male,49,54131,35,12,Delhi,Designer,Silver,2422,13,3.3
+CUST0454,Female,35,69771,37,5,Kolkata,Doctor,Silver,3867,15,1.0
+CUST0455,Male,37,69496,38,6,Mumbai,Engineer,Bronze,3338,14,3.9
+CUST0456,Female,46,65085,11,9,Jaipur,Doctor,Silver,100,16,2.8
+CUST0457,Male,24,77234,34,8,Chennai,Engineer,Silver,2812,16,3.0
+CUST0458,Male,42,98338,50,13,Delhi,Engineer,Gold,7583,9,3.5
+CUST0459,Male,39,91587,49,5,Bangalore,Business Owner,Bronze,6490,12,1.9
+CUST0460,Male,43,23422,11,8,Mumbai,Doctor,Silver,1177,14,3.6
+CUST0461,Male,41,15000,43,4,Surat,Student,Silver,1046,12,3.2
+CUST0462,Female,67,91160,34,3,Mumbai,Doctor,Platinum,4764,11,2.6
+CUST0463,Female,30,26727,42,13,Hyderabad,Lawyer,Bronze,2573,12,3.5
+CUST0464,Female,31,58706,44,6,Bangalore,Designer,Platinum,6002,11,1.8
+CUST0465,Female,30,32236,19,7,Jaipur,Student,Silver,3107,9,3.6
+CUST0466,Male,31,15000,51,10,Delhi,Teacher,Gold,3158,11,4.0
+CUST0467,Male,30,80160,26,7,Chennai,Business Owner,Bronze,4431,16,3.8
+CUST0468,Female,52,86256,59,8,Chennai,Business Owner,Silver,10761,13,4.3
+CUST0469,Male,55,48857,49,8,Pune,Manager,Silver,4247,11,4.7
+CUST0470,Female,31,15000,14,7,Mumbai,Business Owner,Gold,803,7,3.4
+CUST0471,Male,28,49705,55,8,Delhi,Designer,Bronze,7466,10,4.6
+CUST0472,Female,43,75970,39,8,Delhi,Lawyer,Gold,355,11,3.4
+CUST0473,Male,31,23590,31,9,Pune,Teacher,Platinum,776,8,2.8
+CUST0474,Female,45,70134,44,6,Delhi,Student,Platinum,6507,9,3.1
+CUST0475,Female,40,64571,37,8,Chennai,Engineer,Silver,5054,11,3.8
+CUST0476,Female,19,81220,56,11,Delhi,Doctor,Bronze,10670,14,4.6
+CUST0477,Male,56,68348,52,12,Ahmedabad,Business Owner,Bronze,5492,12,3.5
+CUST0478,Female,59,37754,5,7,Jaipur,Doctor,Bronze,100,11,2.8
+CUST0479,Female,30,98504,69,9,Chennai,Designer,Silver,9697,12,4.9
+CUST0480,Female,33,60561,13,6,Bangalore,Engineer,Bronze,1658,17,2.1
+CUST0481,Female,41,64235,54,9,Delhi,Business Owner,Silver,7635,7,2.8
+CUST0482,Female,42,38868,48,5,Mumbai,Manager,Platinum,5249,10,4.4
+CUST0483,Male,45,52588,19,13,Delhi,Manager,Silver,1414,17,5.0
+CUST0484,Female,62,40225,25,12,Hyderabad,Business Owner,Silver,1887,18,4.0
+CUST0485,Female,35,60157,21,8,Chennai,Designer,Bronze,977,15,3.7
+CUST0486,Female,28,112927,50,8,Jaipur,Student,Bronze,7708,9,3.2
+CUST0487,Male,21,26586,23,5,Bangalore,Business Owner,Bronze,2486,8,4.0
+CUST0488,Male,29,19820,37,9,Pune,Engineer,Gold,3503,10,3.6
+CUST0489,Female,37,106192,71,3,Chennai,Business Owner,Silver,10263,9,2.7
+CUST0490,Female,59,59138,58,8,Chennai,Analyst,Platinum,5509,8,3.2
+CUST0491,Male,31,46265,25,10,Delhi,Manager,Bronze,1370,10,2.6
+CUST0492,Female,40,94117,45,8,Bangalore,Analyst,Bronze,7648,15,3.5
+CUST0493,Male,37,48042,9,13,Bangalore,Student,Gold,100,10,3.7
+CUST0494,Male,52,116128,42,3,Pune,Engineer,Silver,4426,9,5.0
+CUST0495,Male,68,83981,59,9,Jaipur,Engineer,Bronze,8937,12,2.9
+CUST0496,Male,31,51338,59,4,Delhi,Teacher,Bronze,4088,15,3.3
+CUST0497,Female,32,125404,39,12,Mumbai,Manager,Gold,7036,9,4.8
+CUST0498,Male,50,48039,25,8,Chennai,Analyst,Platinum,2454,10,5.0
+CUST0499,Female,46,85778,45,6,Chennai,Teacher,Bronze,6319,12,4.0
+CUST0500,Female,60,73380,46,8,Mumbai,Student,Gold,5747,13,3.2
